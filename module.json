@@ -1,0 +1,24 @@
+{
+  "id": "keep-windows-open",
+  "title": "Keep Windows Open",
+  "description": "Stop Escape from closing every window at once and from closing detached windows.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "dist/main.js"
+  ],
+  "authors": [
+    {
+      "name": "Eleazar Morelli Sangil",
+      "url": "https://github.com/elemorelli/keep-windows-open",
+      "discord": "el_ele",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/elemorelli/keep-windows-open",
+  "manifest": "https://raw.githubusercontent.com/elemorelli/keep-windows-open/main/module.json",
+  "download": "https://github.com/elemorelli/keep-windows-open/archive/refs/heads/main.zip"
+}
