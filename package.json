@@ -8,17 +8,17 @@
     "watch": "esbuild src/main.ts --bundle --minify --format=esm --target=es2020 --outfile=dist/main.js --watch",
     "typecheck": "tsc --noEmit --watch",
     "build": "esbuild src/main.ts --bundle --minify --format=esm --target=es2020 --outfile=dist/main.js",
-    "format": "prettier --write \"src/**/*.ts\""
+    "format": "biome format --write"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@biomejs/biome": "2.6.12",
     "concurrently": "^10.0.3",
     "esbuild": "^0.28.1",
     "fvtt-types": "github:League-of-Foundry-Developers/foundry-vtt-types#main",
-    "prettier": "^3.9.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
