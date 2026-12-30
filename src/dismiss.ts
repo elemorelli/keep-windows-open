@@ -13,8 +13,6 @@ const isDetached = (app: ClosableApplication): boolean => {
     return false;
   }
 
-  // @ts-expect-error - `windowId` exists on ApplicationV2#window at runtime (Foundry v14's native
-  // detached-window feature) but fvtt-types doesn't type it yet.
   return Boolean(app.window.windowId);
 };
 
